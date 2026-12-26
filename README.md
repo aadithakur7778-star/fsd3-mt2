@@ -6,6 +6,24 @@ Students can submit complaints about campus facilities and track/manage complain
 
 ---
 
+## Student Details & Live Deployment Links
+
+| Item | Details / Link |
+| --- | --- |
+| **Student Name** | Aditya Singh |
+| **Roll Number** | `2500320100099` |
+| **Live Frontend (Render)** | [https://fsd3-mt2-frontend-y7uf.onrender.com](https://fsd3-mt2-frontend-y7uf.onrender.com) |
+| **Live Backend API (Render)** | [https://fsd3-mt2-backend-s8nb.onrender.com](https://fsd3-mt2-backend-s8nb.onrender.com) |
+| **API Health Check** | [https://fsd3-mt2-backend-s8nb.onrender.com/api/health](https://fsd3-mt2-backend-s8nb.onrender.com/api/health) |
+| **Dashboard Stats API** | [https://fsd3-mt2-backend-s8nb.onrender.com/api/dashboard](https://fsd3-mt2-backend-s8nb.onrender.com/api/dashboard) |
+| **Complaints API** | [https://fsd3-mt2-backend-s8nb.onrender.com/api/complaints](https://fsd3-mt2-backend-s8nb.onrender.com/api/complaints) |
+| **Frontend Source** | [`frontend/`](./frontend) |
+| **Backend Source** | [`backend/`](./backend) |
+
+> **Note:** Both services run on Render's free tier. If the backend has been idle, the first API request may take ~30–50 seconds while the server wakes up.
+
+---
+
 ## Tech Stack
 
 - **Frontend:** React.js (Vite), React Router DOM, Fetch API, CSS3
